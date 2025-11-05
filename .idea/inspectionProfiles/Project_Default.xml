@@ -1,0 +1,29 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="DuplicatedCode" enabled="true" level="WEAK WARNING" enabled_by_default="true">
+      <Languages>
+        <language minSize="48" name="Python" />
+      </Languages>
+    </inspection_tool>
+    <inspection_tool class="PyInterpreterInspection" enabled="false" level="WARNING" enabled_by_default="false" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <list>
+          <option value="beautifulsoup4" />
+          <option value="allure-pytest" />
+          <option value="allure-python-commons" />
+          <option value="playwright" />
+          <option value="pydantic" />
+          <option value="pydantic-settings" />
+          <option value="pytest" />
+          <option value="pytest-playwright" />
+          <option value="pytest-rerunfailures" />
+          <option value="pytest-xdist" />
+          <option value="ui-coverage-tool" />
+          <option value="email_validator" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
